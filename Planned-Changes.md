@@ -1,5 +1,5 @@
 These are planned changes for flowOS.
 
-# Planned Changes
+## Planned Changes
 * Darken screen during Sleep Mode
-* Perfect names on channels
+* Perfect hover names on channels
